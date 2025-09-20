@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wanderlust — Travel Landing (Upgraded)</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav-left"><a href="#" class="brand">Wanderlust</a></div>
+    <div class="nav-right">
+      <a href="#destinations">Destinations</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+
+  <header class="hero" id="hero">
+    <div class="parallax-layer layer-bg" data-speed="0.18"></div>
+    <div class="parallax-layer layer-mid" data-speed="0.45"></div>
+    <div class="parallax-layer layer-fg" data-speed="0.85"></div>
+
+    <div class="hero-content">
+      <div class="hero-icons" aria-hidden="true">
+        <img src="assets/icons/plane.svg" class="icon icon-1" alt="plane icon"/>
+        <img src="assets/icons/hotel.svg" class="icon icon-2" alt="hotel icon"/>
+        <img src="assets/icons/camera.svg" class="icon icon-3" alt="camera icon"/>
+      </div>
+      <h1>Travel the world — one adventure at a time</h1>
+      <p class="subtitle">Curated trips, authentic experiences, and breathtaking vistas.</p>
+      <a class="cta" href="#gallery">Explore Gallery</a>
+      <div class="hero-stats">
+        <div><strong>120+</strong><span>Destinations</span></div>
+        <div><strong>8k+</strong><span>Happy Travelers</span></div>
+        <div><strong>10+</strong><span>Years Experience</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="destinations" class="section card">
+      <h2>Popular Destinations</h2>
+      <div class="grid" id="dest-grid">
+        <article class="dest"><img src="/assets/images/Beach.jpg" alt="Tropical Beach"><h3>Tropical Beach</h3><p>Sun, sand and palm trees.</p></article>
+        <article class="dest"><img src="/assets/images/mOUNTAIN.jpg" alt="Misty Mountains"><h3>Misty Mountains</h3><p>Hike peaceful trails.</p></article>
+        <article class="dest"><img src="/assets/images/City.jpg" alt="Urban Escape"><h3>Urban Escape</h3><p>Culture and nightlife.</p></article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section card">
+      <h2>Photo Gallery</h2>
+      <div class="carousel" id="carousel" aria-roledescription="carousel">
+        <button class="carousel-btn prev" id="prevBtn" aria-label="Previous slide">‹</button>
+        <div class="carousel-track-container">
+          <ul class="carousel-track" id="track">
+            <li class="carousel-slide"><img src="/assets/images/Beach.jpg" alt="Tropical Beach"></li>
+            <li class="carousel-slide"><img src="/assets/images/mOUNTAIN.jpg" alt="Misty Mountains"></li>
+            <li class="carousel-slide"><img src="/assets/images/City.jpg" alt="Urban Escape"></li>
+            <li class="carousel-slide"><img src="/assets/images/forest.jpg" alt="Green Forests"></li>
+            <li class="carousel-slide"><img src="/assets/images/desert.jpg" alt="Golden Desert"></li>
+            <li class="carousel-slide"><img src="/assets/images/Island.jpg" alt="Remote Island"></li>
+          </ul>
+        </div>
+        <button class="carousel-btn next" id="nextBtn" aria-label="Next slide">›</button>
+        <div class="carousel-dots" id="dots"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section card">
+      <h2>Contact Us</h2>
+      <form id="contactForm" class="contact-form" action="https://formspree.io/f/mandgrej" method="POST">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <div class="actions"><button type="submit" class="btn primary">Send Message</button></div>
+        <p id="formStatus" class="muted small" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <div class="sticky-cta" id="stickyCta" role="region" aria-label="Booking call to action">
+    <div class="cta-inner"><div class="cta-text"><strong>Ready to book?</strong><span>Plan your dream trip with us.</span></div><a href="#contact" class="btn cta-btn">Book Now</a></div>
+    <button id="ctaClose" class="cta-close" aria-label="Close booking bar">✕</button>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Wanderlust — Crafted with ❤️</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
